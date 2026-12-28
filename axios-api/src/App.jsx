@@ -1,6 +1,8 @@
 const App = () => {
   return (
-    <>Hello World</>
+    <div>
+      <h1>Hello world</h1>
+    </div>
   )
 }
 
