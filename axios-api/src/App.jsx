@@ -15,7 +15,6 @@ const App = () => {
 
   return (
     <div className="p-2">
-      <input type="text" placeholder="Image Url"/>
       <button
         onClick={getData}
         className="text-xl px-3 py-1 bg-emerald-600 rounded-2xl active:scale-97 cursor-pointer"

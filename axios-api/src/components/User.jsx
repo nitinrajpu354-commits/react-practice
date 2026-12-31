@@ -1,9 +1,9 @@
 const User = (props) => {
   return (
-    <div className="bg-gray-800 text-white p-4 rounded-xl h-50">
+    <div className="flex flex-col items-center justify-center bg-blue-600 text-white p-4 rounded-xl h-70">
         <h1>{props.elem.username}</h1>
         <h2>{props.elem.name}</h2>
-        <h3>{props.elem.address.city}</h3>
+        <h3>{props.elem.email}</h3>
     </div>
   )
 }
