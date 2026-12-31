@@ -1,5 +1,5 @@
 import axios from "axios";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import User from "./components/User";
 
 const App = () => {
@@ -12,6 +12,10 @@ const App = () => {
     console.log(response.data);
     setAllData(response.data);
   }
+
+  useEffect(function() {
+    getData()
+  }, [])
 
   return (
     <div className="p-2">
