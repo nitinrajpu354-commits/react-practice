@@ -23,7 +23,9 @@ const App = () => {
       </button>
       <div className="grid grid-cols-3 gap-3 mt-4">
         {allData.map((elem, idx) => {
-          return <User elem={elem} key={idx} />;
+          return <div key={idx}>
+            <User elem={elem}/>
+          </div>
         })}
       </div>
     </div>
